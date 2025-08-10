@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Wireless Headphones",
+    "description": "High-quality noise-canceling headphones with premium sound quality and long battery life. Perfect for music lovers and professionals.",
+    "basePrice": 299,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    "rating": 4.8,
+    "reviewCount": 1247,
+    "variants": [
+      { 
+        "type": "color", 
+        "name": "Color", 
+        "options": ["Black", "White", "Silver"] 
+      },
+      { 
+        "type": "storage", 
+        "name": "Storage", 
+        "options": ["32GB", "64GB"], 
+        "priceModifier": { "64GB": 50 } 
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "description": "Track your fitness goals with this advanced smartwatch featuring heart rate monitoring, GPS, and 7-day battery life.",
+    "basePrice": 199,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+    "rating": 4.6,
+    "reviewCount": 892,
+    "variants": [
+      { 
+        "type": "color", 
+        "name": "Band Color", 
+        "options": ["Black", "Blue", "Pink", "White"] 
+      },
+      { 
+        "type": "size", 
+        "name": "Size", 
+        "options": ["38mm", "42mm"], 
+        "priceModifier": { "42mm": 30 } 
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Wireless Charging Pad",
+    "description": "Fast wireless charging pad compatible with all Qi-enabled devices. Sleek design meets functionality with LED indicator.",
+    "basePrice": 49,
+    "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400&h=400&fit=crop",
+    "rating": 4.4,
+    "reviewCount": 634,
+    "variants": [
+      { 
+        "type": "color", 
+        "name": "Color", 
+        "options": ["Black", "White"] 
+      },
+      { 
+        "type": "power", 
+        "name": "Power Output", 
+        "options": ["10W", "15W"], 
+        "priceModifier": { "15W": 20 } 
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth Speaker",
+    "description": "Portable Bluetooth speaker with 360-degree sound and waterproof design. Perfect companion for any adventure.",
+    "basePrice": 89,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
+    "rating": 4.7,
+    "reviewCount": 1156,
+    "variants": [
+      { 
+        "type": "color", 
+        "name": "Color", 
+        "options": ["Black", "Blue", "Red", "Green"] 
+      },
+      { 
+        "type": "size", 
+        "name": "Size", 
+        "options": ["Compact", "Standard"], 
+        "priceModifier": { "Standard": 40 } 
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Gaming Mouse",
+    "description": "Professional gaming mouse with customizable RGB lighting, precise tracking, and ergonomic design for competitive gaming.",
+    "basePrice": 79,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop",
+    "rating": 4.9,
+    "reviewCount": 2341,
+    "variants": [
+      { 
+        "type": "color", 
+        "name": "Color", 
+        "options": ["Black", "White"] 
+      },
+      { 
+        "type": "dpi", 
+        "name": "DPI", 
+        "options": ["12000", "16000"], 
+        "priceModifier": { "16000": 25 } 
+      }
+    ]
+  }
+]
